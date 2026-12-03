@@ -4,7 +4,8 @@
 Writes a single line to /output/entry.txt: the day the world ends plus a
 short funny reason. The joke: the apocalypse respects the workweek — it
 lands on a Monday, and only because someone replied-all to the planning
-email and the thread never died.
+email and the thread never died. January 4, 2027 is a real Monday, so the
+date and the reason agree with each other.
 """
 
 import os
